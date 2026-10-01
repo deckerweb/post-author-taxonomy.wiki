@@ -143,7 +143,7 @@ Autoren, Zuweisungen und Profilinformationen bleiben in der Datenbank. Archive k
 
 WordPress 6.7+ und PHP 8.0+. Die PHP-Mindestversion steigt gegenüber 1.2.0 von 7.4 auf 8.0, weil die Library PHP 8.0 benötigt. Funktionstests liefen mit WordPress 6.7 und 7.1.2 unter PHP 8.4.5.
 
-[Alle Fragen nach Themen](https://github.com/deckerweb/post-author-taxonomy/wiki/FAQ-Deutsch)
+[Alle Fragen nach Themen](https://github.com/deckerweb/post-author-taxonomy/wiki/FAQ%E2%80%90Deutsch)
 
 <a name="unterstuetzung-und-lizenz"></a>
 
@@ -180,4 +180,4 @@ GPL-2.0-or-later. © 2017–2026 David Decker – DECKERWEB. Neue Grafiken als o
 
 - **Sonstiges:** Erste öffentliche Version.
 
-[Vollständiger Änderungsverlauf](https://github.com/deckerweb/post-author-taxonomy/wiki/Changelog-Deutsch)
+[Vollständiger Änderungsverlauf](https://github.com/deckerweb/post-author-taxonomy/wiki/Changelog%E2%80%90Deutsch)
