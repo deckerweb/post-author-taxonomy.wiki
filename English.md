@@ -143,7 +143,7 @@ Author terms, assignments and profile metadata remain in the database. Archives 
 
 WordPress 6.7+ and PHP 8.0+. The minimum PHP version increased from 7.4 in version 1.2.0 because the bundled Library requires PHP 8.0. Functional tests used WordPress 6.7 and 7.1.2 with PHP 8.4.5.
 
-[All questions by topic](https://github.com/deckerweb/post-author-taxonomy/wiki/FAQ-English)
+[All questions by topic](https://github.com/deckerweb/post-author-taxonomy/wiki/FAQ%E2%80%90English)
 
 <a name="support-and-license"></a>
 
@@ -180,4 +180,4 @@ GPL-2.0-or-later. © 2017–2026 David Decker – DECKERWEB. New artwork is orig
 
 - **Misc:** Initial public release.
 
-[Complete changelog](https://github.com/deckerweb/post-author-taxonomy/wiki/Changelog-English)
+[Complete changelog](https://github.com/deckerweb/post-author-taxonomy/wiki/Changelog%E2%80%90English)
