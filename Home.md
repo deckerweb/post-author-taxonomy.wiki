@@ -11,8 +11,8 @@ Autoren ohne Benutzerkonten, mehrere Autorenangaben, lokale Profile und flexible
 | English | Deutsch |
 | --- | --- |
 | [User guide](https://github.com/deckerweb/post-author-taxonomy/wiki/English) | [Anleitung](https://github.com/deckerweb/post-author-taxonomy/wiki/Deutsch) |
-| [FAQ by topic](https://github.com/deckerweb/post-author-taxonomy/wiki/FAQ-English) | [Fragen nach Themen](https://github.com/deckerweb/post-author-taxonomy/wiki/FAQ-Deutsch) |
-| [Full changelog](https://github.com/deckerweb/post-author-taxonomy/wiki/Changelog-English) | [Vollständiger Änderungsverlauf](https://github.com/deckerweb/post-author-taxonomy/wiki/Changelog-Deutsch) |
+| [FAQ by topic](https://github.com/deckerweb/post-author-taxonomy/wiki/FAQ%E2%80%90English) | [Fragen nach Themen](https://github.com/deckerweb/post-author-taxonomy/wiki/FAQ%E2%80%90Deutsch) |
+| [Full changelog](https://github.com/deckerweb/post-author-taxonomy/wiki/Changelog%E2%80%90English) | [Vollständiger Änderungsverlauf](https://github.com/deckerweb/post-author-taxonomy/wiki/Changelog%E2%80%90Deutsch) |
 
 [Download / Releases](https://github.com/deckerweb/post-author-taxonomy/releases/latest) · [Questions / Fragen](https://github.com/deckerweb/post-author-taxonomy/issues)
 
