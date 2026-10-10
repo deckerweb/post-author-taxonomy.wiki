@@ -211,17 +211,6 @@ Autoren, Zuweisungen, Profilinformationen und Einstellungen bleiben erhalten. Te
 WordPress 6.7+ und PHP 8.0+. Die PHP-Mindestversion steigt gegenüber 1.2.0 von 7.4 auf 8.0, weil die Library PHP 8.0 benötigt. Funktionstests liefen mit WordPress 6.7 und 7.1.2 unter PHP 8.4.5.
 
 [Alle Fragen nach Themen](https://github.com/deckerweb/post-author-taxonomy/wiki/FAQ%E2%80%90Deutsch)
-<<<<<<< Updated upstream
-
-<a name="unterstuetzung-und-lizenz"></a>
-
-## Unterstützung und Lizenz
-
-[Plugin-Website](https://github.com/deckerweb/post-author-taxonomy) · [Unterstützen über Ko-fi](https://ko-fi.com/deckerweb) · [Newsletter](https://eepurl.com/gbAUUn)
-
-GPL-2.0-or-later. © 2017–2026 David Decker – DECKERWEB. Neue Grafiken als originale SVGs. Historische Versionen verwendeten Remix Icon.
-=======
->>>>>>> Stashed changes
 
 <a name="aenderungsverlauf"></a>
 
@@ -258,8 +247,6 @@ GPL-2.0-or-later. © 2017–2026 David Decker – DECKERWEB. Neue Grafiken als o
 - **Sonstiges:** Erste öffentliche Version.
 
 [Vollständiger Änderungsverlauf](https://github.com/deckerweb/post-author-taxonomy/wiki/Changelog%E2%80%90Deutsch)
-<<<<<<< Updated upstream
-=======
 
 <a name="ueber-das-plugin"></a>
 
@@ -280,4 +267,3 @@ Entwickelt und herausgegeben von David Decker – DECKERWEB. Seit 2017 für Auto
 © 2017–2026 David Decker – DECKERWEB · GPL v2 or later.
 
 [Grafiken und eingebundene Komponenten](https://github.com/deckerweb/post-author-taxonomy/blob/master/docs/ASSETS-de.md)
->>>>>>> Stashed changes

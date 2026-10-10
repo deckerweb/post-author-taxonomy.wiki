@@ -211,17 +211,6 @@ Authors, assignments, profile metadata and settings remain. Uninstall removes te
 WordPress 6.7+ and PHP 8.0+. The minimum PHP version increased from 7.4 in version 1.2.0 because the bundled Library requires PHP 8.0. Functional tests used WordPress 6.7 and 7.1.2 with PHP 8.4.5.
 
 [All questions by topic](https://github.com/deckerweb/post-author-taxonomy/wiki/FAQ%E2%80%90English)
-<<<<<<< Updated upstream
-
-<a name="support-and-license"></a>
-
-## Support and license
-
-[Plugin website](https://github.com/deckerweb/post-author-taxonomy) · [Support via Ko-fi](https://ko-fi.com/deckerweb) · [Newsletter](https://eepurl.com/gbAUUn)
-
-GPL-2.0-or-later. © 2017–2026 David Decker – DECKERWEB. New artwork is original SVG. Historical releases used Remix Icon graphics.
-=======
->>>>>>> Stashed changes
 
 <a name="changelog"></a>
 
@@ -258,8 +247,6 @@ GPL-2.0-or-later. © 2017–2026 David Decker – DECKERWEB. New artwork is orig
 - **Misc:** Initial public release.
 
 [Complete changelog](https://github.com/deckerweb/post-author-taxonomy/wiki/Changelog%E2%80%90English)
-<<<<<<< Updated upstream
-=======
 
 <a name="about-the-plugin"></a>
 
@@ -280,4 +267,3 @@ Developed and published by David Decker – DECKERWEB. Public-taxonomy author at
 © 2017–2026 David Decker – DECKERWEB · GPL v2 or later.
 
 [Artwork and bundled components](https://github.com/deckerweb/post-author-taxonomy/blob/master/docs/ASSETS.md)
->>>>>>> Stashed changes
