@@ -216,6 +216,10 @@ WordPress 6.7+ and PHP 8.1+. The minimum PHP version increased from 7.4 in versi
 
 ## Changelog
 
+### 1.4.3 · 2026-11-09
+
+- **Fixed:** Updated deckerweb Library to 1.3.0 and Updater to 2.4.0: normal updates are independent of the catalog, with bounded downloads and stricter package checks.
+
 ### 1.4.2 — 2026-10-22
 
 - **Fixed:** the bundled updater 2.2.1 remains active when another plugin loads an older updater first.

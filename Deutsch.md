@@ -216,6 +216,10 @@ WordPress 6.7+ und PHP 8.1+. Die PHP-Mindestversion steigt gegenüber 1.2.0 von 
 
 ## Änderungsverlauf
 
+### 1.4.3 · 2026-11-09
+
+- **Behoben:** deckerweb Library auf 1.3.0 und Updater auf 2.4.0 aktualisiert: normale Updates unabhängig vom Katalog, begrenzte Downloads und strengere Paketprüfung.
+
 ### 1.4.2 — 2026-10-22
 
 - **Behoben:** Der eingebettete Updater 2.2.1 bleibt aktiv, wenn ein anderes Plugin zuvor einen älteren Updater lädt.
